@@ -1,0 +1,22 @@
+=====================================
+EDA DSS-FUNDACIÓN
+=====================================
+
+Número de registros: 10000
+Número de variables: 19
+
+Variables numéricas: 16
+Variables categóricas: 3
+
+Variables categóricas:
+- sexo
+- diagnostico
+- nivel_prioridad
+
+Distribución porcentual de prioridades:
+
+nivel_prioridad
+Media      29.66
+Baja       29.17
+Alta       28.17
+Crítica    13.00

@@ -1,0 +1,5 @@
+Modelo,Accuracy,Precision,Recall,F1-score
+XGBoost,0.7995,0.8006,0.7995,0.7998
+Random Forest,0.7885,0.7922,0.7885,0.7894
+Logistic Regression,0.7725,0.7735,0.7725,0.7725
+Decision Tree,0.72,0.7226,0.72,0.7205
